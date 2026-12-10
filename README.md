@@ -1,10 +1,29 @@
 # Hi, I'm Ethan Casey
 
-CS Senior @ University of the Pacific (2022-2026)
+M.S. Business Analytics candidate with a B.S. in Computer Science, seeking a data analytics role. 
 
-Incoming MS Business Analytics @ Santa Clara University (Starting Fall 2026)
+Combines a programming foundation with graduate training in data analysis and visualization, with hands-on experience in Python, R, SQL, Excel, and Tableau. 
 
-I build tools that make data useful — from production pipelines to full-stack applications.
+Has applied these skills on collaborative team projects to analyze data and solve business problems, and communicated findings clearly to both technical and non-technical audiences.
+
+---
+
+## 🎓 Education
+
+#### Santa Clara University — MS Business Analytics *(2026-)*
+- VP, Branding & Creative Content - Graduate Business AI Club
+
+
+#### **University of the Pacific** — BS Computer Science *(2022–2026)*
+
+---
+
+## 💼 Experience
+
+#### **AMD** — Software Engineering Intern *(Summer 2023)*
+
+- Improved maintainability and performance by migrating a SQL editing tool from Perl to Python
+- Reduced data refresh times by optimizing data loading pipelines in Microsoft Power BI
 
 ---
 
@@ -20,39 +39,30 @@ I build tools that make data useful — from production pipelines to full-stack 
 ![GitHub](https://img.shields.io/badge/GitHUB-123456?style=flat&logo=git&logoColor=white)
 ---
 
-## 📌 Featured Project
+## 📌 Featured Projects
 
-### [Inventory Management System](https://github.com/TheEmac/SeniorProject)
+#### Analytics Showdown Competition (2026)
+- Analyzed a Bolt and eWAKA dataset as a team using Python and R to optimize rider allocation and fleet deployment
+- Presented recommendations to judges and sponsor company
+
+#### [Inventory Management System](https://github.com/TheEmac/SeniorProject)
 
 > Senior capstone project — Python · MySQL
 
-Full-stack inventory system built with a team of two. 
-
-Designed a relational MySQL database to track products, stock levels, and order history. 
-
-Built with Python GUI frontend and Python backend for automated alerts and CRUD operations.
-
----
-
-## 💼 Experience
-
-- **AMD** — Software Engineering Intern *(Summer 2023)*
-
-Migrated a SQL editing tool from Perl to Python. Optimized reporting pipelines in Power BI.
-
----
-
-## 🎓 Education
-
-- **Santa Clara University** — MS Business Analytics *(Starting Fall 2026)*
-- **University of the Pacific** — BS Computer Science *(2022–2026)*
+- Full-stack inventory system built with a team of two
+- Designed a relational MySQL database to track products, stock levels, and order history
+- Built with Python GUI frontend and Python backend for automated alerts and CRUD operations
 
 ---
 
 ## 🪪 Certifications
 
-- **Part 107 Remote Pilot Certificate (sUAS / Commercial Drone)** - FAA - Issued Aug 2025
-- **Scuba Advanced Open Water Certification** - PADI - Issued May 2023
+#### **Part 107 Remote Pilot Certificate (sUAS / Commercial Drone)** - FAA - Issued Aug 2025
+#### **Scuba Certifications** - PADI 
+- Open Water, 2023
+- Advanced Open Water, 2025
+- Rescue Diver, 2026
+
 
 ---
 
